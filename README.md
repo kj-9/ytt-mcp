@@ -9,6 +9,12 @@ youtube transcription mcp server
 
 ## Installation
 
+For gemini-cli:
+
+```sh
+❯ uvx fastmcp install gemini-cli ytt_mcp/server.py
+```
+
 ## Usage
 
 ## Development

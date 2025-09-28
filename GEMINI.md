@@ -15,3 +15,7 @@ This is a Python project that provides a command-line tool and a `fastmcp` serve
 *   The project uses `ruff` for linting and formatting.
 *   Type checking is done with `ty`.
 *   Tests are written with `pytest`.
+
+### FastMCP Server
+
+This project includes a `fastmcp` server. FastMCP is a Pythonic framework for building and deploying Multi-Capability Protocol (MCP) servers and clients, offering features for authentication, logging, message handling, and integrations with various LLM APIs. For more details, refer to the official documentation: https://gofastmcp.com/llms.txt

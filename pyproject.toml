@@ -28,6 +28,7 @@ ytt-mcp = "ytt_mcp.cli:cli"
 [dependency-groups]
 dev = [
     "pytest",
+    "pytest-asyncio",
     "ty",
     "ruff",
 ]

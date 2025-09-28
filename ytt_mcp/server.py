@@ -3,10 +3,10 @@ import tempfile
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
-import os
 
 import yt_dlp
 from fastmcp import FastMCP
+from yt_dlp.utils import DownloadError
 
 mcp = FastMCP("YouTube Transcript MCP Server")
 
@@ -27,7 +27,7 @@ def download_subtitles(url, path, sub_format, sub_lang) -> Path:
     try:
         with yt_dlp.YoutubeDL(ydl_opts) as ydl:
             ydl.download([url])
-    except yt_dlp.utils.DownloadError as e:
+    except DownloadError as e:
         raise RuntimeError(
             f"yt-dlp failed to download content.\n"
             f"This could be due to missing subtitles, anti-bot measures, or other issues.\n"
